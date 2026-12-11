@@ -1,0 +1,26 @@
+# build output
+out/
+out-test/
+*.class
+
+# runtime / generated data
+logs/
+sample/
+demo-output/
+
+# documentation, report and presentation files (kept locally only)
+docs/
+
+# tests and test scripts (kept locally only)
+test/
+scripts/test.bat
+scripts/test.sh
+
+# editor / OS / Office temp files
+.vscode/
+.idea/
+*.iml
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
